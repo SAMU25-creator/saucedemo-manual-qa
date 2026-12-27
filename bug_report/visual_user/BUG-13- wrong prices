@@ -1,0 +1,25 @@
+# BUG-13: Product list shows wrong, changing prices
+
+- **Severity:** High
+- **Priority:** High
+- **Requirement:** REQ-02, REQ-03
+- **Test case:** TC-46, TC-48, TC-49
+- **Date found:** 27 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with visual_user / secret_sauce.
+2. Note the prices on the product list.
+3. Choose another sort option and compare the prices.
+4. Add all six items and open the cart.
+
+## Expected result
+Prices are correct, stay the same, and price sorting orders them correctly.
+
+## Actual result
+Prices on the list change and differ from the cart (Backpack shows $76.34 on the list but $29.99 in the cart). Price (low to high) and (high to low) do not work.
+
+## Screenshot
+![alt text](BUG-13-screenshot-1.png)
+
+![alt text](BUG-13-screenshot-2.png)

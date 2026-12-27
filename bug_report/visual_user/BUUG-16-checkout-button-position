@@ -1,0 +1,21 @@
+# BUG-16: Checkout button is at the top of the cart page
+
+- **Severity:** Medium
+- **Priority:** Medium
+- **Requirement:** REQ-05
+- **Test case:** TC-52
+- **Date found:** 27 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with visual_user / secret_sauce.
+2. Add items to the cart and open the cart.
+
+## Expected result
+The Checkout button is below the list of items.
+
+## Actual result
+The Checkout button is in the top right corner, above the page header area.
+
+## Screenshot
+![alt text](BUG-16-screenshot.png)

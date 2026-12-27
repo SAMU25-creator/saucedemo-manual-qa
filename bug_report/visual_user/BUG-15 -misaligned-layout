@@ -1,0 +1,21 @@
+# BUG-15: Cart icon, names and a button are out of line
+
+- **Severity:** Low
+- **Priority:** Low
+- **Requirement:** REQ-02
+- **Test case:** TC-50
+- **Date found:** 27 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with visual_user / secret_sauce.
+2. Look at the layout of the product list.
+
+## Expected result
+Icons, names and buttons are aligned.
+
+## Actual result
+The cart icon sits too low, the Bolt T-Shirt and Fleece Jacket names are indented, the last Add to cart button sticks out of its card, and the menu icon is slightly tilted.
+
+## Screenshot
+![alt text](BUG-15-screenshot.png)

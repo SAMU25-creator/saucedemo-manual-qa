@@ -33,3 +33,23 @@ TC-31,REQ-05,Checkout with all 6 items,Functional,Boundary value analysis,1. Add
 TC-32,REQ-08,All Items menu link,Functional,Error guessing,1. Open menu 2. Click All Items,standard_user / secret_sauce,Product list opens,Product list opened,Pass
 TC-33,REQ-08,About menu link,Functional,Error guessing,1. Open menu 2. Click About,standard_user / secret_sauce,Sauce Labs site opens,Sauce Labs site opened,Pass
 TC-34,REQ-08,Reset App State,Functional,Error guessing,1. Add an item 2. Open menu 3. Click Reset App State,standard_user / secret_sauce,Cart empties and buttons show Add to cart,Cart emptied but button still shows Remove (BUG-07),Fail
+TC-35,REQ-06,Enter details at checkout,Functional,Error guessing,1. Add an item 2. Checkout 3. Fill in all three fields 4. Continue,problem_user / secret_sauce,Each field keeps its text and the order summary opens,Last Name stays empty and text goes into First Name (BUG-08),Fail
+TC-36,REQ-01,Login response time,Regression,Error guessing,1. Log in 2. Time until products appear,performance_glitch_user / secret_sauce,"Products appear almost immediately, as for standard_user",Took a couple of seconds (BUG-09),Fail
+TC-37,REQ-03,Sorting response time,Regression,Error guessing,1. Log in 2. Choose Name (Z to A) 3. Time the reorder,performance_glitch_user / secret_sauce,Products reorder almost immediately,Took about 5 to 7 seconds (BUG-09),Fail
+TC-38,REQ-07,Add to cart and complete checkout,Regression,Error guessing,1. Add an item 2. Complete checkout,performance_glitch_user / secret_sauce,Order completes,Order completed,Pass
+TC-39,REQ-03,Sort products,Regression,Error guessing,1. Log in 2. Choose another sort option,error_user / secret_sauce,Products are reordered,"Error pop-up, no reorder (BUG-10)",Fail
+TC-40,REQ-05,Add all six items to the cart,Regression,Error guessing,1. Log in 2. Add all six items,error_user / secret_sauce,Cart shows 6,Only three items were added (BUG-03),Fail
+TC-41,REQ-06,Type a last name at checkout,Regression,Error guessing,1. Add an item 2. Checkout 3. Type in Last Name,error_user / secret_sauce,Text appears in Last Name,Nothing can be typed (BUG-11),Fail
+TC-42,REQ-06,Continue without a last name,Regression,Error guessing,1. Leave Last Name empty 2. Continue,error_user / secret_sauce,Checkout is blocked,Order summary opened (BUG-11),Fail
+TC-43,REQ-07,Finish an order,Regression,Error guessing,1. Reach the order summary 2. Click Finish,error_user / secret_sauce,Order completes,Order did not complete (BUG-12),Fail
+TC-44,REQ-08,Reset App State,Regression,Error guessing,1. Add items 2. Open menu 3. Click Reset App State,error_user / secret_sauce,Cart empties and buttons show Add to cart,Cart emptied but buttons still show Remove (BUG-07),Fail
+TC-45,REQ-02,Product pictures match the products,UI,Error guessing,1. Log in 2. Check each picture,visual_user / secret_sauce,Each picture matches,First product shows a dog (BUG-14),Fail
+TC-46,REQ-02,Product prices are correct,UI,Error guessing,1. Log in 2. Compare list prices with cart prices,visual_user / secret_sauce,Prices match,Prices differ and change (BUG-13),Fail
+TC-47,REQ-03,Sort by Name (Z to A),Regression,Error guessing,1. Choose Name (Z to A),visual_user / secret_sauce,Reverse alphabetical order,Names were in reverse alphabetical order,Pass
+TC-48,REQ-03,Sort by Price (low to high),Regression,Error guessing,1. Choose Price (low to high),visual_user / secret_sauce,Prices ascend,Sort did not work (BUG-13),Fail
+TC-49,REQ-03,Sort by Price (high to low),Regression,Error guessing,1. Choose Price (high to low),visual_user / secret_sauce,Prices descend,Sort did not work (BUG-13),Fail
+TC-50,REQ-02,Product list layout,UI,Error guessing,1. Log in 2. Check alignment,visual_user / secret_sauce,Everything is aligned,Items out of line (BUG-15),Fail
+TC-51,REQ-05,Add all six items,Regression,Error guessing,1. Add all six items,visual_user / secret_sauce,Cart shows 6,Cart showed 6,Pass
+TC-52,REQ-05,Checkout button position,UI,Error guessing,1. Open the cart,visual_user / secret_sauce,Button is below the items,Button is at the top (BUG-16),Fail
+TC-53,REQ-07,Finish an order,Regression,Error guessing,1. Complete checkout,visual_user / secret_sauce,Order completes,Order completed,Pass
+TC-54,REQ-08,Reset App State,Regression,Error guessing,1. Add items 2. Reset App State,visual_user / secret_sauce,Buttons show Add to cart,Buttons still show Remove (BUG-07),Fail

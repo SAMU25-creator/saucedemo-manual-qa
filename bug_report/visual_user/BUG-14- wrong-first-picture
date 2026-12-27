@@ -1,0 +1,24 @@
+# BUG-14: First product in the list shows a dog picture
+
+- **Severity:** Medium
+- **Priority:** Medium
+- **Requirement:** REQ-02
+- **Test case:** TC-45
+- **Date found:** 27 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with visual_user / secret_sauce.
+2. Look at the first product.
+3. Choose Name (Z to A) and look at the first product again.
+
+## Expected result
+Each product shows its own picture.
+
+## Actual result
+Whichever product is first shows a dog: the Backpack in A to Z, the red T-Shirt in Z to A.
+
+## Screenshot
+![alt text](BUG-14-screenshot-1.png)
+
+![alt text](BUG-14-screenshot-2.png)
