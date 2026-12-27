@@ -1,0 +1,21 @@
+# BUG-05: Clicking a product opens a different product
+
+- **Severity:** High
+- **Priority:** High
+- **Requirement:** REQ-04
+- **Test case:** TC-17
+- **Date found:** 22 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with problem_user / secret_sauce.
+2. Click the product name "Sauce Labs Backpack".
+
+## Expected result
+The details page for Sauce Labs Backpack opens.
+
+## Actual result
+The details page for Sauce Labs Fleece Jacket opens.
+
+## Screenshot
+![alt text](<Screenshot 2026-12-22 211504.png>)

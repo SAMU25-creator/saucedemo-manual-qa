@@ -1,0 +1,21 @@
+# BUG-03: Three of six products cannot be added to the cart
+
+- **Severity:** High
+- **Priority:** High
+- **Requirement:** REQ-05
+- **Test case:** TC-18
+- **Date found:** 22 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with problem_user / secret_sauce.
+2. Click Add to cart on all six products.
+
+## Expected result
+All six are added and the cart shows 6.
+
+## Actual result
+Backpack, Bike Light and Onesie are added. Bolt T-Shirt, Fleece Jacket and Test.allTheThings() T-Shirt (Red) are not. The cart shows 3.
+
+## Screenshot
+![alt text](<Screenshot 2026-12-22 202832.png>)

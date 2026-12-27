@@ -1,0 +1,24 @@
+# BUG-06: An order can be completed with an empty cart
+
+- **Severity:** Medium
+- **Priority:** High
+- **Requirement:** REQ-07
+- **Test case:** TC-29
+- **Date found:** 22 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with standard_user / secret_sauce.
+2. Make sure the cart is empty and open it.
+3. Click Checkout, fill in the three fields and click Continue.
+4. Click Finish.
+
+## Expected result
+Checkout is blocked and the user is told the cart is empty (assumed business rule).
+
+## Actual result
+The order completes and the confirmation message is shown.
+
+## Screenshot
+![alt text](<Screenshot 2026-12-22 214656.png>)
+![alt text](<Screenshot 2026-12-22 214713.png>)

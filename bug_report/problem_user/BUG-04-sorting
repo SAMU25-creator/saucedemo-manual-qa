@@ -1,0 +1,23 @@
+# BUG-04: Sort menu does not reorder products
+
+- **Severity:** Medium
+- **Priority:** Medium
+- **Requirement:** REQ-03
+- **Test case:** TC-19, TC-20, TC-21
+- **Date found:** 22 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with problem_user / secret_sauce.
+2. In the sort menu, choose Name (Z to A).
+3. Repeat with Price (low to high) and Price (high to low).
+
+## Expected result
+Products are reordered to match the chosen option.
+
+## Actual result
+After selecting Name (Z to A), Price (low to high) or Price (high to low), the sort box stays on Name (A to Z) and the product order does not change.
+
+## Screenshot
+![alt text](<Screenshot 2026-12-27 190054.png>)
+![alt text](<Screenshot 2026-12-27 185936.png>)

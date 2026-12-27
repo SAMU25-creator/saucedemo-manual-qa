@@ -1,0 +1,23 @@
+# BUG-01: Login error message text is cut off
+
+- **Severity:** Low (the login page still works, but the message is hard to read)
+- **Priority:** Low
+- **Requirement:** REQ-01
+- **Test case:** TC-11
+- **Date found:** 21 December 2026
+- **Environment:** Google Chrome on desktop, zoom reset to 100%
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with standard_user / secret_sauce.
+2. Open the menu and click Logout.
+3. Enter https://www.saucedemo.com/inventory.html in the address bar and press Enter.
+4. Look at the red error message.
+
+## Expected result
+The whole error message fits inside the red box and is readable.
+
+## Actual result
+The message is taller than the red box. The first and last lines are cut off.
+
+## Screenshot
+![alt text](<Screenshot 2026-12-21 225324.png>)

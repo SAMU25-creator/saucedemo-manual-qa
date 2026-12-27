@@ -1,0 +1,22 @@
+# BUG-07: Reset App State does not reset the Remove buttons
+
+- **Severity:** Low
+- **Priority:** Low
+- **Requirement:** REQ-08
+- **Test case:** TC-34
+- **Date found:** 22 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with standard_user / secret_sauce.
+2. Click Add to cart on Sauce Labs Bike Light.
+3. Open the menu and click Reset App State.
+
+## Expected result
+The cart is emptied and the button changes back to Add to cart.
+
+## Actual result
+The cart is emptied but the button still says Remove.
+
+## Screenshot
+![alt text](image.png)

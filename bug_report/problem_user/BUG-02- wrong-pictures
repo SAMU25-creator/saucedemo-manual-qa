@@ -1,0 +1,21 @@
+# BUG-02: All products show the same wrong picture
+
+- **Severity:** Medium
+- **Priority:** Medium
+- **Requirement:** REQ-02
+- **Test case:** TC-16
+- **Date found:** 22 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with problem_user / secret_sauce.
+2. Look at the pictures on the product list.
+
+## Expected result
+Each product shows its own picture.
+
+## Actual result
+All six products show the same picture of a dog.
+
+## Screenshot
+![alt text](<Screenshot 2026-12-22 202750.png>)
