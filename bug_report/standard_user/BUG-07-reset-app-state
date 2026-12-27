@@ -6,6 +6,7 @@
 - **Test case:** TC-34
 - **Date found:** 22 December 2026
 - **Environment:** Google Chrome on desktop
+- **Also affects:** error_user (27 December 2026)
 
 ## Steps to reproduce
 1. Open https://www.saucedemo.com and log in with standard_user / secret_sauce.

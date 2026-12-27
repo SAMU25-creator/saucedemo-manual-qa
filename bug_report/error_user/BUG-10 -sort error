@@ -1,0 +1,20 @@
+## BUG-10: Sorting shows an error pop-up
+Severity: Medium
+Priority: Medium
+Requirement: REQ-03
+Test case: TC-39
+Date found: 27 December 2026
+Environment: Google Chrome on desktop
+
+## Steps to reproduce
+Open https://www.saucedemo.com and log in with error_user / secret_sauce.
+In the sort menu, choose another sort option.
+
+## Expected result
+Products are reordered.
+
+## Actual result
+A pop-up says "Sorting is broken! This error has been reported to Backtrace." and the products are not reordered.
+
+## Screenshot
+![alt text](BUG-10-screenshot.png)
