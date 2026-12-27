@@ -1,0 +1,19 @@
+# BUG-09: Login and sorting are slow for performance_glitch_user
+
+- **Severity:** Medium
+- **Priority:** Medium
+- **Requirement:** REQ-01, REQ-03
+- **Test case:** TC-36, TC-37
+- **Date found:** 27 December 2026
+- **Environment:** Google Chrome on desktop
+
+## Steps to reproduce
+1. Open https://www.saucedemo.com and log in with performance_glitch_user / secret_sauce.
+2. Time how long the products take to appear.
+3. In the sort menu, choose Name (Z to A) and time how long the products take to reorder.
+
+## Expected result
+Both happen almost immediately, as they do for standard_user.
+
+## Actual result
+Login takes a couple of seconds. Sorting to Name (Z to A) takes about 5 to 7 seconds. Times were counted by hand.
